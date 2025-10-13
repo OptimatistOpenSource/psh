@@ -19,7 +19,7 @@ chrono = { workspace = true }
 clap = { workspace = true, features = ["derive", "wrap_help"] }
 tonic = { workspace = true }
 prost = { workspace = true }
-tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }
+tokio = { workspace = true, features = ["macros", "rt-multi-thread", "fs"] }
 nix = { workspace = true, features = ["user", "hostname"] }
 wasmtime = { workspace = true }
 wasmtime-wasi = { workspace = true }
@@ -50,6 +50,9 @@ influxdb-line-protocol = { workspace = true }
 psh-proto = { workspace = true }
 mimalloc = { workspace = true }
 nvml-wrapper = { workspace = true }
+perf-event-rs = { workspace = true }
+num_cpus = { workspace = true }
+object = { workspace = true }
 
 [lints]
 workspace = true
@@ -58,7 +61,7 @@ workspace = true
 host-op-perf = { path = "crates/op/host-op-perf" }
 host-op-system = { path = "crates/op/host-op-system" }
 psh-system = { path = "crates/psh-system" }
-perf-event-rs = { git = "https://github.com/OptimatistOpenSource/perf-event-rs.git", rev = "423ca26f53b27193d2321028dae5fd362a9673e9" }
+perf-event-rs = { git = "https://github.com/OptimatistOpenSource/perf-event-rs.git", rev = "d6881f34b8a9cde1d70dab5fb1415271e6b0bb25" }
 tokio = "^1"
 libc = "^0.2"
 chrono = "^0.4"
@@ -87,9 +90,10 @@ local-ip-address = "^0.6"
 TinyUFO = "0.4"
 crossbeam = "0.8"
 influxdb-line-protocol = "2"
-psh-proto = { git = "https://github.com/OptimatistOpenSource/psh-proto.git", rev = "ca2919053029cb584b478611f8bf8496bf3cf7f7" }
+psh-proto = { git = "https://github.com/OptimatistOpenSource/psh-proto.git", rev = "5cf7cc9" }
 mimalloc = "0.1"
 nvml-wrapper = "0.10.0"
+object = "0.37"
 
 [workspace.lints.rust]
 
